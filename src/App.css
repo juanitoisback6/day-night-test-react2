@@ -1,0 +1,42 @@
+*{
+          margin: 0;
+          box-sizing: border-box;
+          font-family: monospace;
+}
+
+
+body{
+          height: 100vh;
+}
+
+nav{
+          
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          border: 5px solid rgb(138, 138, 138);
+          height: 100px;
+
+}
+
+.h1nav {
+          margin: 10px;
+}
+
+nav > button {
+          margin: 10px;
+          border: none;
+          background: none;
+          cursor: pointer;
+}
+
+.light{
+          background-color: aliceblue;
+          color: black;
+}
+
+.dark{
+          background-color: rgb(0, 0, 0);
+          color: rgb(255, 255, 255);
+}
+ 
